@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Morissette Fan Site</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+  
+<body>
+
+  <header>
+  <nav>
+    <h1 class="logo">MORISSETTE</h1>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#performances">Performances</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#updates">Updates</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+
+  </nav>
+</header>
+
+<section class="news-updates" id="news-updates">
+  <h2>News & Updates</h2>
+
+  <div class="updates-container">
+    <!-- Single update -->
+    <div class="update-card">
+      <img src="Gallery/RANDOM/newmusic.jpg" alt="New Music Release">
+      <div class="update-content">
+        <h3>New Music Release!</h3>
+        <span class="update-date">May 20, 2026</span>
+        <p>Morissette just released her latest single "Phoenix Rising"! Listen now on all streaming platforms.</p>
+      </div>
+    </div>
+
+    <div class="update-card">
+      <img src="Gallery/RANDOM/hero.jpg" alt="TV Performance">
+      <div class="update-content">
+        <h3>TV Performance</h3>
+        <span class="update-date">May 15, 2026</span>
+        <p>She performed live on "The Tonight Show" and wowed the audience with her vocals!</p>
+      </div>
+    </div>
+
+    <!-- More updates can be added here -->
+  </div>
+</section>
+
+
+  
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Made with love by Stan Morissette.
+    </p>
+  </footer>
+
+
+
+
+<script>
+function toggleMenu(){
+  const nav = document.querySelector(".nav-links");
+  const toggle = document.querySelector(".menu-toggle");
+
+  nav.classList.toggle("show");
+
+  // change icon
+  if(nav.classList.contains("show")){
+    toggle.textContent = "✕";
+  } else {
+    toggle.textContent = "☰";
+  }
+}
+
+// Hide menu when a nav link is clicked (mobile)
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.querySelector(".nav-links").classList.remove("show");
+    document.querySelector(".menu-toggle").textContent = "☰";
+  });
+});
+</script>
+
+</body>
+</html>

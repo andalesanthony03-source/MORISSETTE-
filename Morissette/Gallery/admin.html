@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Panel</title>
+</head>
+<body>
+  <h1>Admin: Add Update</h1>
+  <form id="updateForm">
+    <input type="text" placeholder="Title" id="title"><br>
+    <input type="text" placeholder="Date" id="date"><br>
+    <input type="text" placeholder="Image path" id="img"><br>
+    <textarea placeholder="Description" id="desc"></textarea><br>
+    <button type="submit">Add Update</button>
+  </form>
+
+  <script>
+    document.getElementById('updateForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const update = {
+        title: document.getElementById('title').value,
+        date: document.getElementById('date').value,
+        img: document.getElementById('img').value,
+        description: document.getElementById('desc').value
+      };
+      console.log('Copy this JSON to updates.json:', JSON.stringify(update, null, 2));
+      alert('Check console! Copy the JSON and add it to updates.json');
+    });
+  </script>
+</body>
+</html>
